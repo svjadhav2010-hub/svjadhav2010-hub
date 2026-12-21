@@ -1,16 +1,24 @@
+<div align="center">
+
 # Hi 👋 I'm Swayam Jadhav
 
 ### Software Developer • Full Stack Developer • Computer Engineering Student
 
-🚀 B.Tech Computer Engineering Student (2023–2027)  
-🏫 K.K. Wagh Institute of Engineering Education & Research, Nashik  
-💻 MERN Stack | Next.js | React.js | Node.js  
-🤖 Interested in AI-powered applications and software engineering  
+🚀 B.Tech Computer Engineering Student (2023–2027)
 
-🌐 **Portfolio:** [swayamjadhav.vercel.app](https://swayamjadhav.vercel.app/)  
-📧 **Email:** swayamvjadhav2010@gmail.com
+🏫 K.K. Wagh Institute of Engineering Education & Research, Nashik
 
----
+💻 MERN Stack | Next.js | React.js | Node.js
+
+🤖 Interested in AI-powered applications and software engineering
+
+<br/>
+
+🌐 **Portfolio:** [swayamjadhav.vercel.app](https://swayamjadhav.vercel.app/)
+
+📧 **Email:** [swayamvjadhav2010@gmail.com](mailto:swayamvjadhav2010@gmail.com)
+
+</div>
 
 # 💫 About Me
 
